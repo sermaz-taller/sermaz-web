@@ -1,208 +1,225 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <title>SERMAZ - Taller Automotriz</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<title>SERMAZ - Taller Automotriz</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
 
-    <style>
-        body {
-            margin: 0;
-            font-family: 'Poppins', sans-serif;
-            background-color: #111;
-            color: #fff;
-        }
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #111;
+    color: #fff;
+}
 
-        header {
-            background: #000;
-            padding: 15px 40px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            position: sticky;
-            top: 0;
-        }
+header {
+    background: #000;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
 
-        header h1 {
-            color: red;
-        }
+header h1 { color: red; }
 
-        nav a {
-            color: white;
-            margin: 0 15px;
-            text-decoration: none;
-        }
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
 
-        .btn {
-            background: red;
-            padding: 10px 20px;
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-            display: inline-block;
-            margin-top: 10px;
-        }
+.btn {
+    background: red;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
 
-        .hero {
-            height: 90vh;
-            background: url('https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2') center/cover no-repeat;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            flex-direction: column;
-        }
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
 
-        .hero h2 {
-            font-size: 3rem;
-        }
+.section {
+    padding: 60px 40px;
+    text-align: center;
+}
 
-        .section {
-            padding: 60px 40px;
-            text-align: center;
-        }
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+}
 
-        .services {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
-            gap: 20px;
-        }
+.card {
+    background: #1c1c1c;
+    padding: 20px;
+    border-radius: 10px;
+}
 
-        .card {
-            background: #1c1c1c;
-            padding: 20px;
-            border-radius: 10px;
-        }
+input {
+    padding: 10px;
+    margin: 5px;
+    width: 200px;
+}
 
-        .cta {
-            background: red;
-            padding: 50px;
-        }
+button {
+    padding: 10px;
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
 
-        footer {
-            background: black;
-            text-align: center;
-            padding: 20px;
-        }
+.cta {
+    background: red;
+    padding: 50px;
+}
 
-        /* WHATSAPP FLOAT */
-        .whatsapp {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            background: #25D366;
-            color: white;
-            font-size: 28px;
-            padding: 15px 18px;
-            border-radius: 50%;
-            text-decoration: none;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
-            z-index: 1000;
-        }
+footer {
+    background: black;
+    text-align: center;
+    padding: 20px;
+}
 
-        .whatsapp:hover {
-            transform: scale(1.1);
-        }
-    </style>
+/* WhatsApp */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    font-size: 28px;
+    padding: 15px;
+    border-radius: 50%;
+}
+</style>
 </head>
 
 <body>
 
-<!-- HEADER -->
 <header>
-    <h1>SERMAZ</h1>
-    <nav>
-        <a href="#">Inicio</a>
-        <a href="#">Servicios</a>
-        <a href="#">Contacto</a>
-    </nav>
+<h1>SERMAZ</h1>
+<nav>
+<a href="#">Inicio</a>
+<a href="#">Servicios</a>
+<a href="#">Sistema</a>
+<a href="#">Contacto</a>
+</nav>
 
-    <a href="https://wa.me/50252045598?text=Hola%20SERMAZ,%20quiero%20agendar%20una%20cita%20para%20mi%20veh%C3%ADculo" 
-       class="btn" target="_blank">
-       Agendar Cita
-    </a>
+<a href="https://wa.me/50252045598?text=Hola%20SERMAZ,%20quiero%20agendar%20una%20cita" class="btn" target="_blank">
+Agendar Cita
+</a>
 </header>
 
-<!-- HERO -->
 <section class="hero">
-    <h2>40 años de confianza en servicio automotriz</h2>
-    <p>Diagnóstico profesional | Mecánica general | Más de 90 marcas</p>
+<h2>40 años de confianza en servicio automotriz</h2>
+<p>Diagnóstico profesional | Mecánica general</p>
 
-    <a href="https://wa.me/50252045598?text=Hola%20SERMAZ,%20quiero%20agendar%20una%20cita%20para%20mi%20veh%C3%ADculo" 
-       class="btn" target="_blank">
-       Agendar Cita
-    </a>
+<a href="https://wa.me/50252045598?text=Hola%20SERMAZ,%20quiero%20agendar%20una%20cita" class="btn" target="_blank">
+Agendar Cita
+</a>
 </section>
 
-<!-- SERVICIOS -->
 <section class="section">
-    <h2>Nuestros Servicios</h2>
-    <div class="services">
-        <div class="card">🔧 Mecánica General</div>
-        <div class="card">💻 Diagnóstico con Scanner</div>
-        <div class="card">🛑 Frenos</div>
-        <div class="card">🔄 Servicio Menor y Mayor</div>
-    </div>
+<h2>Servicios</h2>
+<div class="services">
+<div class="card">🔧 Mecánica General</div>
+<div class="card">💻 Scanner</div>
+<div class="card">🛑 Frenos</div>
+<div class="card">🔄 Mantenimiento</div>
+</div>
 </section>
 
-<!-- CONFIANZA -->
+<!-- SISTEMA -->
 <section class="section">
-    <h2>¿Por qué elegir SERMAZ?</h2>
-    <p>✔ +40 años de experiencia</p>
-    <p>✔ Más de 90 marcas atendidas</p>
-    <p>✔ Diagnóstico profesional</p>
-    <p>✔ Atención personalizada</p>
+<h2>Sistema SERMAZ</h2>
+
+<h3>💰 Cotizador</h3>
+<input id="servicio" placeholder="Servicio">
+<input id="precio" type="number" placeholder="Precio">
+<button onclick="addCot()">Agregar</button>
+<ul id="cot"></ul>
+<h4>Total: Q <span id="total">0</span></h4>
+
+<hr>
+
+<h3>📦 Inventario</h3>
+<input id="prod" placeholder="Producto">
+<input id="cant" type="number" placeholder="Cantidad">
+<button onclick="addInv()">Agregar</button>
+<ul id="inv"></ul>
+
+<hr>
+
+<h3>🚗 Servicios Vehículo</h3>
+<input id="veh" placeholder="Vehículo">
+<input id="det" placeholder="Servicio">
+<button onclick="addServ()">Guardar</button>
+<ul id="serv"></ul>
 </section>
 
-<!-- PROCESO -->
-<section class="section">
-    <h2>Así trabajamos</h2>
-    <p>1. Recibimos tu vehículo</p>
-    <p>2. Diagnóstico con scanner</p>
-    <p>3. Cotización clara</p>
-    <p>4. Reparación profesional</p>
-    <p>5. Entrega garantizada</p>
-</section>
-
-<!-- TESTIMONIOS -->
-<section class="section">
-    <h2>Testimonios</h2>
-    <p>"Excelente servicio, muy confiables" ⭐⭐⭐⭐⭐</p>
-    <p>"Diagnóstico rápido y preciso" ⭐⭐⭐⭐⭐</p>
-</section>
-
-<!-- CTA -->
 <section class="cta">
-    <h2>¿Tu vehículo necesita mantenimiento?</h2>
-
-    <a href="https://wa.me/50252045598?text=Hola%20SERMAZ,%20quiero%20cotizar%20un%20servicio.%20Mi%20veh%C3%ADculo%20es:%20________" 
-       class="btn" target="_blank">
-       Escribir por WhatsApp
-    </a>
+<h2>¿Necesitas mantenimiento?</h2>
+<a href="https://wa.me/50252045598?text=Hola%20SERMAZ,%20quiero%20cotizar%20un%20servicio" class="btn">WhatsApp</a>
 </section>
 
-<!-- CONTACTO -->
 <section class="section">
-    <h2>Contáctanos</h2>
-    <p>📍 6ta Avenida 3-21 zona 2 Mixco</p>
-    <p>📞 2250-4525</p>
-    <p>🕒 Lunes a viernes 8:00 am – 5:30 pm</p>
-    <p>🕒 Sábados 8:00 am – 12:00 pm</p>
+<h2>Contacto</h2>
+<p>📍 Mixco</p>
+<p>📞 2250-4525</p>
+<p>🕒 L-V 8:00–5:30 | Sáb 8:00–12:00</p>
 </section>
 
-<!-- FOOTER -->
 <footer>
-    <p>© 2026 SERMAZ</p>
+<p>© SERMAZ</p>
 </footer>
 
-<!-- BOTÓN FLOTANTE WHATSAPP -->
-<a href="https://wa.me/50252045598?text=Hola%20SERMAZ,%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios" 
-   class="whatsapp" target="_blank">
-   💬
-</a>
+<a href="https://wa.me/50252045598?text=Hola%20SERMAZ,%20quiero%20informaci%C3%B3n" class="whatsapp">💬</a>
+
+<script>
+let total = 0;
+
+function addCot(){
+let s=document.getElementById("servicio").value;
+let p=parseFloat(document.getElementById("precio").value);
+if(!s||!p)return;
+total+=p;
+document.getElementById("total").innerText=total;
+let li=document.createElement("li");
+li.innerText=s+" Q"+p;
+document.getElementById("cot").appendChild(li);
+}
+
+function addInv(){
+let p=document.getElementById("prod").value;
+let c=document.getElementById("cant").value;
+if(!p||!c)return;
+let li=document.createElement("li");
+li.innerText=p+" ("+c+")";
+document.getElementById("inv").appendChild(li);
+}
+
+function addServ(){
+let v=document.getElementById("veh").value;
+let d=document.getElementById("det").value;
+if(!v||!d)return;
+let li=document.createElement("li");
+li.innerText=v+" → "+d;
+document.getElementById("serv").appendChild(li);
+}
+</script>
 
 </body>
 </html>
